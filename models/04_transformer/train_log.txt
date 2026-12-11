@@ -1,0 +1,222 @@
+
+Search: Running Trial #1
+
+Value             |Best Value So Far |Hyperparameter
+True              |True              |fine_tune_embeddings
+64                |64                |d_model
+0.1               |0.1               |dropout
+1                 |1                 |num_blocks
+4                 |4                 |num_heads
+128               |128               |ff_dim
+0.3               |0.3               |dense_dropout
+0.00012554        |0.00012554        |learning_rate
+adam              |adam              |optimizer
+
+Epoch 1/3
+79/79 - 45s - 575ms/step - accuracy: 0.5837 - loss: 0.6801 - val_accuracy: 0.7461 - val_loss: 0.5712
+Epoch 2/3
+79/79 - 76s - 965ms/step - accuracy: 0.7839 - loss: 0.4848 - val_accuracy: 0.8215 - val_loss: 0.4135
+Epoch 3/3
+79/79 - 41s - 523ms/step - accuracy: 0.8488 - loss: 0.3633 - val_accuracy: 0.8445 - val_loss: 0.3697
+
+Trial 1 Complete [00h 02m 43s]
+val_accuracy: 0.8445250988006592
+
+Best val_accuracy So Far: 0.8445250988006592
+Total elapsed time: 00h 02m 43s
+
+Search: Running Trial #2
+
+Value             |Best Value So Far |Hyperparameter
+False             |True              |fine_tune_embeddings
+128               |64                |d_model
+0.2               |0.1               |dropout
+2                 |1                 |num_blocks
+2                 |4                 |num_heads
+256               |128               |ff_dim
+0.2               |0.3               |dense_dropout
+0.00072086        |0.00012554        |learning_rate
+adam              |adam              |optimizer
+
+Epoch 1/3
+79/79 - 88s - 1s/step - accuracy: 0.6795 - loss: 0.6073 - val_accuracy: 0.8012 - val_loss: 0.4610
+Epoch 2/3
+79/79 - 79s - 1s/step - accuracy: 0.8284 - loss: 0.3847 - val_accuracy: 0.8258 - val_loss: 0.4141
+Epoch 3/3
+79/79 - 81s - 1s/step - accuracy: 0.8494 - loss: 0.3470 - val_accuracy: 0.8480 - val_loss: 0.3799
+
+Trial 2 Complete [00h 04m 12s]
+val_accuracy: 0.847953200340271
+
+Best val_accuracy So Far: 0.847953200340271
+Total elapsed time: 00h 06m 55s
+
+Search: Running Trial #3
+
+Value             |Best Value So Far |Hyperparameter
+False             |False             |fine_tune_embeddings
+64                |128               |d_model
+0.2               |0.2               |dropout
+1                 |2                 |num_blocks
+2                 |2                 |num_heads
+128               |256               |ff_dim
+0.2               |0.2               |dense_dropout
+0.00012897        |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 27s - 339ms/step - accuracy: 0.5936 - loss: 0.6609 - val_accuracy: 0.6886 - val_loss: 0.5892
+Epoch 2/3
+79/79 - 40s - 503ms/step - accuracy: 0.7273 - loss: 0.5520 - val_accuracy: 0.7774 - val_loss: 0.4962
+Epoch 3/3
+79/79 - 24s - 306ms/step - accuracy: 0.7738 - loss: 0.4951 - val_accuracy: 0.7951 - val_loss: 0.4575
+
+Trial 3 Complete [00h 01m 48s]
+val_accuracy: 0.7951200008392334
+
+Best val_accuracy So Far: 0.847953200340271
+Total elapsed time: 00h 08m 44s
+
+Search: Running Trial #4
+
+Value             |Best Value So Far |Hyperparameter
+True              |False             |fine_tune_embeddings
+128               |128               |d_model
+0.1               |0.2               |dropout
+1                 |2                 |num_blocks
+2                 |2                 |num_heads
+256               |256               |ff_dim
+0.3               |0.2               |dense_dropout
+0.00035266        |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 50s - 634ms/step - accuracy: 0.6138 - loss: 0.6729 - val_accuracy: 0.6812 - val_loss: 0.5722
+Epoch 2/3
+79/79 - 46s - 582ms/step - accuracy: 0.7386 - loss: 0.5137 - val_accuracy: 0.8010 - val_loss: 0.4228
+Epoch 3/3
+79/79 - 47s - 598ms/step - accuracy: 0.7877 - loss: 0.4447 - val_accuracy: 0.8115 - val_loss: 0.4168
+
+Trial 4 Complete [00h 02m 58s]
+val_accuracy: 0.8114539384841919
+
+Best val_accuracy So Far: 0.847953200340271
+Total elapsed time: 00h 11m 42s
+
+Search: Running Trial #5
+
+Value             |Best Value So Far |Hyperparameter
+True              |False             |fine_tune_embeddings
+64                |128               |d_model
+0.1               |0.2               |dropout
+2                 |2                 |num_blocks
+2                 |2                 |num_heads
+128               |256               |ff_dim
+0.4               |0.2               |dense_dropout
+0.00019716        |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 66s - 835ms/step - accuracy: 0.6433 - loss: 0.6271 - val_accuracy: 0.7766 - val_loss: 0.4770
+Epoch 2/3
+79/79 - 71s - 900ms/step - accuracy: 0.7791 - loss: 0.4668 - val_accuracy: 0.7963 - val_loss: 0.4466
+Epoch 3/3
+79/79 - 59s - 744ms/step - accuracy: 0.8167 - loss: 0.4046 - val_accuracy: 0.8389 - val_loss: 0.3621
+
+Trial 5 Complete [00h 03m 39s]
+val_accuracy: 0.8388788104057312
+
+Best val_accuracy So Far: 0.847953200340271
+Total elapsed time: 00h 15m 22s
+
+Search: Running Trial #6
+
+Value             |Best Value So Far |Hyperparameter
+False             |False             |fine_tune_embeddings
+64                |128               |d_model
+0.1               |0.2               |dropout
+1                 |2                 |num_blocks
+2                 |2                 |num_heads
+128               |256               |ff_dim
+0.4               |0.2               |dense_dropout
+0.00064223        |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 26s - 327ms/step - accuracy: 0.6181 - loss: 0.6663 - val_accuracy: 0.7570 - val_loss: 0.5059
+Epoch 2/3
+79/79 - 39s - 489ms/step - accuracy: 0.7361 - loss: 0.5276 - val_accuracy: 0.7631 - val_loss: 0.4872
+Epoch 3/3
+79/79 - 41s - 523ms/step - accuracy: 0.7642 - loss: 0.4886 - val_accuracy: 0.8026 - val_loss: 0.4247
+
+Trial 6 Complete [00h 02m 03s]
+val_accuracy: 0.8025811910629272
+
+Best val_accuracy So Far: 0.847953200340271
+Total elapsed time: 00h 17m 25s
+
+Search: Running Trial #7
+
+Value             |Best Value So Far |Hyperparameter
+False             |False             |fine_tune_embeddings
+64                |128               |d_model
+0.1               |0.2               |dropout
+1                 |2                 |num_blocks
+2                 |2                 |num_heads
+256               |256               |ff_dim
+0.2               |0.2               |dense_dropout
+0.0027937         |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 29s - 366ms/step - accuracy: 0.5388 - loss: 0.8035 - val_accuracy: 0.6721 - val_loss: 0.6354
+Epoch 2/3
+79/79 - 27s - 336ms/step - accuracy: 0.7015 - loss: 0.5782 - val_accuracy: 0.8159 - val_loss: 0.4061
+Epoch 3/3
+79/79 - 25s - 318ms/step - accuracy: 0.8153 - loss: 0.4126 - val_accuracy: 0.8199 - val_loss: 0.3852
+
+Trial 7 Complete [00h 01m 21s]
+val_accuracy: 0.8199234008789062
+
+Best val_accuracy So Far: 0.847953200340271
+Total elapsed time: 00h 18m 46s
+
+Search: Running Trial #8
+
+Value             |Best Value So Far |Hyperparameter
+True              |False             |fine_tune_embeddings
+128               |128               |d_model
+0.1               |0.2               |dropout
+1                 |2                 |num_blocks
+2                 |2                 |num_heads
+256               |256               |ff_dim
+0.4               |0.2               |dense_dropout
+0.00051388        |0.00072086        |learning_rate
+adam              |adam              |optimizer
+
+Epoch 1/3
+79/79 - 48s - 613ms/step - accuracy: 0.7300 - loss: 0.5285 - val_accuracy: 0.8415 - val_loss: 0.3557
+Epoch 2/3
+79/79 - 78s - 991ms/step - accuracy: 0.8902 - loss: 0.2726 - val_accuracy: 0.8651 - val_loss: 0.3259
+Epoch 3/3
+79/79 - 82s - 1s/step - accuracy: 0.9249 - loss: 0.1898 - val_accuracy: 0.8643 - val_loss: 0.3633
+
+Trial 8 Complete [00h 03m 30s]
+val_accuracy: 0.8650937676429749
+
+Best val_accuracy So Far: 0.8650937676429749
+Total elapsed time: 00h 22m 16s
+Best hyperparameters: {'fine_tune_embeddings': True, 'd_model': 128, 'dropout': 0.1, 'num_blocks': 1, 'num_heads': 2, 'ff_dim': 256, 'dense_dropout': 0.4, 'learning_rate': 0.0005138775347018371, 'optimizer': 'adam'}
+Epoch 1/8
+272/272 - 148s - 544ms/step - accuracy: 0.8071 - loss: 0.4089 - val_accuracy: 0.8724 - val_loss: 0.3047 - learning_rate: 5.1388e-04
+Epoch 2/8
+272/272 - 140s - 514ms/step - accuracy: 0.9081 - loss: 0.2312 - val_accuracy: 0.8744 - val_loss: 0.3179 - learning_rate: 5.1388e-04
+Epoch 3/8
+272/272 - 149s - 547ms/step - accuracy: 0.9433 - loss: 0.1540 - val_accuracy: 0.8742 - val_loss: 0.3682 - learning_rate: 2.5694e-04
+{
+  "accuracy": 0.8782898053846929,
+  "precision": 0.8402527075812274,
+  "recall": 0.9353023909985936,
+  "f1": 0.8852334315869544,
+  "roc_auc": 0.9527025938751457
+}

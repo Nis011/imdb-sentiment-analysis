@@ -1,0 +1,66 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "test_metrics": {
+    "accuracy": 0.913885247554704,
+    "precision": 0.9079754601226994,
+    "recall": 0.9218404661442636,
+    "f1": 0.9148554336989033,
+    "roc_auc": 0.972148156825039
+  },
+  "confusion_matrix": {
+    "labels": [
+      "negative",
+      "positive"
+    ],
+    "matrix": [
+      [
+        4475,
+        465
+      ],
+      [
+        389,
+        4588
+      ]
+    ]
+  },
+  "best_hyperparameters": {
+    "C": 16
+  },
+  "tuning": {
+    "trials": [
+      {
+        "C": 0.5,
+        "val_accuracy": 0.8947368421052632
+      },
+      {
+        "C": 1,
+        "val_accuracy": 0.8995765275257108
+      },
+      {
+        "C": 2,
+        "val_accuracy": 0.9064327485380117
+      },
+      {
+        "C": 4,
+        "val_accuracy": 0.9092558983666061
+      },
+      {
+        "C": 8,
+        "val_accuracy": 0.9149021980237951
+      },
+      {
+        "C": 16,
+        "val_accuracy": 0.9153055051421658
+      },
+      {
+        "C": 32,
+        "val_accuracy": 0.9114740875176447
+      },
+      {
+        "C": 64,
+        "val_accuracy": 0.9126840088727566
+      }
+    ]
+  },
+  "n_features": 200000
+}

@@ -1,0 +1,228 @@
+
+Search: Running Trial #1
+
+Value             |Best Value So Far |Hyperparameter
+True              |True              |fine_tune_embeddings
+0.1               |0.1               |embedding_dropout
+64                |64                |gru_units
+1                 |1                 |gru_layers
+0.2               |0.2               |gru_input_dropout
+0.3               |0.3               |dense_dropout
+64                |64                |dense_units
+0.00012554        |0.00012554        |learning_rate
+adam              |adam              |optimizer
+
+Epoch 1/3
+79/79 - 27s - 348ms/step - accuracy: 0.5263 - loss: 0.7005 - val_accuracy: 0.5568 - val_loss: 0.6945
+Epoch 2/3
+79/79 - 46s - 586ms/step - accuracy: 0.5631 - loss: 0.6932 - val_accuracy: 0.6403 - val_loss: 0.6823
+Epoch 3/3
+79/79 - 57s - 717ms/step - accuracy: 0.6192 - loss: 0.6763 - val_accuracy: 0.7477 - val_loss: 0.6470
+
+Trial 1 Complete [00h 02m 11s]
+val_accuracy: 0.7477313876152039
+
+Best val_accuracy So Far: 0.7477313876152039
+Total elapsed time: 00h 02m 11s
+
+Search: Running Trial #2
+
+Value             |Best Value So Far |Hyperparameter
+False             |True              |fine_tune_embeddings
+0.4               |0.1               |embedding_dropout
+64                |64                |gru_units
+2                 |1                 |gru_layers
+0                 |0.2               |gru_input_dropout
+0.4               |0.3               |dense_dropout
+32                |64                |dense_units
+0.00072086        |0.00012554        |learning_rate
+adam              |adam              |optimizer
+
+Epoch 1/3
+79/79 - 24s - 304ms/step - accuracy: 0.5639 - loss: 0.6858 - val_accuracy: 0.7435 - val_loss: 0.5740
+Epoch 2/3
+79/79 - 21s - 268ms/step - accuracy: 0.7433 - loss: 0.5283 - val_accuracy: 0.8129 - val_loss: 0.4266
+Epoch 3/3
+79/79 - 23s - 285ms/step - accuracy: 0.8019 - loss: 0.4423 - val_accuracy: 0.8330 - val_loss: 0.3854
+
+Trial 2 Complete [00h 01m 08s]
+val_accuracy: 0.8330308794975281
+
+Best val_accuracy So Far: 0.8330308794975281
+Total elapsed time: 00h 03m 19s
+
+Search: Running Trial #3
+
+Value             |Best Value So Far |Hyperparameter
+False             |False             |fine_tune_embeddings
+0.2               |0.4               |embedding_dropout
+128               |64                |gru_units
+1                 |2                 |gru_layers
+0.1               |0                 |gru_input_dropout
+0.3               |0.4               |dense_dropout
+32                |32                |dense_units
+0.00012897        |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 26s - 334ms/step - accuracy: 0.5189 - loss: 0.6978 - val_accuracy: 0.6199 - val_loss: 0.6912
+Epoch 2/3
+79/79 - 38s - 487ms/step - accuracy: 0.5512 - loss: 0.6916 - val_accuracy: 0.6753 - val_loss: 0.6820
+Epoch 3/3
+79/79 - 26s - 334ms/step - accuracy: 0.5941 - loss: 0.6813 - val_accuracy: 0.7145 - val_loss: 0.6684
+
+Trial 3 Complete [00h 01m 32s]
+val_accuracy: 0.7144585847854614
+
+Best val_accuracy So Far: 0.8330308794975281
+Total elapsed time: 00h 04m 51s
+
+Search: Running Trial #4
+
+Value             |Best Value So Far |Hyperparameter
+True              |False             |fine_tune_embeddings
+0.4               |0.4               |embedding_dropout
+32                |64                |gru_units
+1                 |2                 |gru_layers
+0                 |0                 |gru_input_dropout
+0.4               |0.4               |dense_dropout
+32                |32                |dense_units
+0.00035266        |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 20s - 255ms/step - accuracy: 0.5269 - loss: 0.6959 - val_accuracy: 0.5683 - val_loss: 0.6887
+Epoch 2/3
+79/79 - 18s - 223ms/step - accuracy: 0.5595 - loss: 0.6876 - val_accuracy: 0.7229 - val_loss: 0.6673
+Epoch 3/3
+79/79 - 17s - 218ms/step - accuracy: 0.6252 - loss: 0.6626 - val_accuracy: 0.7606 - val_loss: 0.6200
+
+Trial 4 Complete [00h 00m 55s]
+val_accuracy: 0.7606372237205505
+
+Best val_accuracy So Far: 0.8330308794975281
+Total elapsed time: 00h 05m 47s
+
+Search: Running Trial #5
+
+Value             |Best Value So Far |Hyperparameter
+True              |False             |fine_tune_embeddings
+0.1               |0.4               |embedding_dropout
+32                |64                |gru_units
+2                 |2                 |gru_layers
+0                 |0                 |gru_input_dropout
+0.3               |0.4               |dense_dropout
+64                |32                |dense_units
+0.00019716        |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 25s - 317ms/step - accuracy: 0.5206 - loss: 0.6982 - val_accuracy: 0.6249 - val_loss: 0.6942
+Epoch 2/3
+79/79 - 41s - 514ms/step - accuracy: 0.5678 - loss: 0.6894 - val_accuracy: 0.7219 - val_loss: 0.6779
+Epoch 3/3
+79/79 - 24s - 306ms/step - accuracy: 0.6655 - loss: 0.6614 - val_accuracy: 0.7467 - val_loss: 0.6278
+
+Trial 5 Complete [00h 01m 47s]
+val_accuracy: 0.7467231154441833
+
+Best val_accuracy So Far: 0.8330308794975281
+Total elapsed time: 00h 07m 34s
+
+Search: Running Trial #6
+
+Value             |Best Value So Far |Hyperparameter
+False             |False             |fine_tune_embeddings
+0.2               |0.4               |embedding_dropout
+32                |64                |gru_units
+1                 |2                 |gru_layers
+0                 |0                 |gru_input_dropout
+0.3               |0.4               |dense_dropout
+64                |32                |dense_units
+0.00064223        |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 11s - 141ms/step - accuracy: 0.5655 - loss: 0.6877 - val_accuracy: 0.7570 - val_loss: 0.6452
+Epoch 2/3
+79/79 - 10s - 127ms/step - accuracy: 0.7159 - loss: 0.5828 - val_accuracy: 0.8054 - val_loss: 0.4551
+Epoch 3/3
+79/79 - 9s - 113ms/step - accuracy: 0.7692 - loss: 0.4930 - val_accuracy: 0.8068 - val_loss: 0.4280
+
+Trial 6 Complete [00h 00m 32s]
+val_accuracy: 0.8068158626556396
+
+Best val_accuracy So Far: 0.8330308794975281
+Total elapsed time: 00h 08m 06s
+
+Search: Running Trial #7
+
+Value             |Best Value So Far |Hyperparameter
+False             |False             |fine_tune_embeddings
+0.1               |0.4               |embedding_dropout
+64                |64                |gru_units
+1                 |2                 |gru_layers
+0                 |0                 |gru_input_dropout
+0.3               |0.4               |dense_dropout
+32                |32                |dense_units
+0.0027937         |0.00072086        |learning_rate
+rmsprop           |adam              |optimizer
+
+Epoch 1/3
+79/79 - 16s - 196ms/step - accuracy: 0.6739 - loss: 0.5926 - val_accuracy: 0.8094 - val_loss: 0.4357
+Epoch 2/3
+79/79 - 14s - 175ms/step - accuracy: 0.8016 - loss: 0.4364 - val_accuracy: 0.8191 - val_loss: 0.3875
+Epoch 3/3
+79/79 - 20s - 257ms/step - accuracy: 0.8237 - loss: 0.3960 - val_accuracy: 0.8342 - val_loss: 0.3666
+
+Trial 7 Complete [00h 00m 50s]
+val_accuracy: 0.8342407941818237
+
+Best val_accuracy So Far: 0.8342407941818237
+Total elapsed time: 00h 08m 56s
+
+Search: Running Trial #8
+
+Value             |Best Value So Far |Hyperparameter
+True              |False             |fine_tune_embeddings
+0.3               |0.1               |embedding_dropout
+32                |64                |gru_units
+1                 |1                 |gru_layers
+0                 |0                 |gru_input_dropout
+0.4               |0.3               |dense_dropout
+64                |32                |dense_units
+0.00051388        |0.0027937         |learning_rate
+adam              |rmsprop           |optimizer
+
+Epoch 1/3
+79/79 - 19s - 241ms/step - accuracy: 0.5519 - loss: 0.6918 - val_accuracy: 0.6929 - val_loss: 0.6647
+Epoch 2/3
+79/79 - 18s - 229ms/step - accuracy: 0.7047 - loss: 0.5961 - val_accuracy: 0.8127 - val_loss: 0.4328
+Epoch 3/3
+79/79 - 15s - 191ms/step - accuracy: 0.8298 - loss: 0.3999 - val_accuracy: 0.8504 - val_loss: 0.3500
+
+Trial 8 Complete [00h 00m 58s]
+val_accuracy: 0.8503730297088623
+
+Best val_accuracy So Far: 0.8503730297088623
+Total elapsed time: 00h 09m 54s
+Best hyperparameters: {'fine_tune_embeddings': True, 'embedding_dropout': 0.30000000000000004, 'gru_units': 32, 'gru_layers': 1, 'gru_input_dropout': 0.0, 'dense_dropout': 0.4, 'dense_units': 64, 'learning_rate': 0.0005138775347018371, 'optimizer': 'adam'}
+Epoch 1/8
+272/272 - 49s - 179ms/step - accuracy: 0.7038 - loss: 0.5498 - val_accuracy: 0.8510 - val_loss: 0.3459 - learning_rate: 5.1388e-04
+Epoch 2/8
+272/272 - 80s - 296ms/step - accuracy: 0.8719 - loss: 0.3122 - val_accuracy: 0.8681 - val_loss: 0.3240 - learning_rate: 5.1388e-04
+Epoch 3/8
+272/272 - 48s - 176ms/step - accuracy: 0.9045 - loss: 0.2476 - val_accuracy: 0.8709 - val_loss: 0.3360 - learning_rate: 5.1388e-04
+Epoch 4/8
+272/272 - 81s - 299ms/step - accuracy: 0.9310 - loss: 0.1912 - val_accuracy: 0.8879 - val_loss: 0.3054 - learning_rate: 2.5694e-04
+Epoch 5/8
+272/272 - 47s - 175ms/step - accuracy: 0.9413 - loss: 0.1675 - val_accuracy: 0.8838 - val_loss: 0.3233 - learning_rate: 2.5694e-04
+Epoch 6/8
+272/272 - 48s - 175ms/step - accuracy: 0.9514 - loss: 0.1429 - val_accuracy: 0.8873 - val_loss: 0.3413 - learning_rate: 1.2847e-04
+{
+  "accuracy": 0.8929111626499949,
+  "precision": 0.8911088911088911,
+  "recall": 0.8961221619449468,
+  "f1": 0.8936084952915248,
+  "roc_auc": 0.957571082038104
+}

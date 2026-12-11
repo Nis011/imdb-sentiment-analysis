@@ -1,0 +1,204 @@
+{
+  "model": "Transformer encoder + Word2Vec",
+  "test_metrics": {
+    "accuracy": 0.8782898053846929,
+    "precision": 0.8402527075812274,
+    "recall": 0.9353023909985936,
+    "f1": 0.8852334315869544,
+    "roc_auc": 0.9527025938751457
+  },
+  "confusion_matrix": {
+    "labels": [
+      "negative",
+      "positive"
+    ],
+    "matrix": [
+      [
+        4055,
+        885
+      ],
+      [
+        322,
+        4655
+      ]
+    ]
+  },
+  "best_hyperparameters": {
+    "fine_tune_embeddings": true,
+    "d_model": 128,
+    "dropout": 0.1,
+    "num_blocks": 1,
+    "num_heads": 2,
+    "ff_dim": 256,
+    "dense_dropout": 0.4,
+    "learning_rate": 0.0005138775347018371,
+    "optimizer": "adam"
+  },
+  "tuning": {
+    "method": "Keras Tuner RandomSearch",
+    "objective": "val_accuracy",
+    "trials": [
+      {
+        "trial": "7",
+        "val_accuracy": 0.8650937676429749,
+        "hyperparameters": {
+          "fine_tune_embeddings": true,
+          "d_model": 128,
+          "dropout": 0.1,
+          "num_blocks": 1,
+          "num_heads": 2,
+          "ff_dim": 256,
+          "dense_dropout": 0.4,
+          "learning_rate": 0.0005138775347018371,
+          "optimizer": "adam"
+        }
+      },
+      {
+        "trial": "1",
+        "val_accuracy": 0.847953200340271,
+        "hyperparameters": {
+          "fine_tune_embeddings": false,
+          "d_model": 128,
+          "dropout": 0.2,
+          "num_blocks": 2,
+          "num_heads": 2,
+          "ff_dim": 256,
+          "dense_dropout": 0.2,
+          "learning_rate": 0.0007208563892715417,
+          "optimizer": "adam"
+        }
+      },
+      {
+        "trial": "0",
+        "val_accuracy": 0.8445250988006592,
+        "hyperparameters": {
+          "fine_tune_embeddings": true,
+          "d_model": 64,
+          "dropout": 0.1,
+          "num_blocks": 1,
+          "num_heads": 4,
+          "ff_dim": 128,
+          "dense_dropout": 0.30000000000000004,
+          "learning_rate": 0.00012554393678406627,
+          "optimizer": "adam"
+        }
+      },
+      {
+        "trial": "4",
+        "val_accuracy": 0.8388788104057312,
+        "hyperparameters": {
+          "fine_tune_embeddings": true,
+          "d_model": 64,
+          "dropout": 0.1,
+          "num_blocks": 2,
+          "num_heads": 2,
+          "ff_dim": 128,
+          "dense_dropout": 0.4,
+          "learning_rate": 0.00019715905158614684,
+          "optimizer": "rmsprop"
+        }
+      },
+      {
+        "trial": "6",
+        "val_accuracy": 0.8199234008789062,
+        "hyperparameters": {
+          "fine_tune_embeddings": false,
+          "d_model": 64,
+          "dropout": 0.1,
+          "num_blocks": 1,
+          "num_heads": 2,
+          "ff_dim": 256,
+          "dense_dropout": 0.2,
+          "learning_rate": 0.002793674101922152,
+          "optimizer": "rmsprop"
+        }
+      },
+      {
+        "trial": "3",
+        "val_accuracy": 0.8114539384841919,
+        "hyperparameters": {
+          "fine_tune_embeddings": true,
+          "d_model": 128,
+          "dropout": 0.1,
+          "num_blocks": 1,
+          "num_heads": 2,
+          "ff_dim": 256,
+          "dense_dropout": 0.30000000000000004,
+          "learning_rate": 0.0003526607206482556,
+          "optimizer": "rmsprop"
+        }
+      },
+      {
+        "trial": "5",
+        "val_accuracy": 0.8025811910629272,
+        "hyperparameters": {
+          "fine_tune_embeddings": false,
+          "d_model": 64,
+          "dropout": 0.1,
+          "num_blocks": 1,
+          "num_heads": 2,
+          "ff_dim": 128,
+          "dense_dropout": 0.4,
+          "learning_rate": 0.0006422323782990909,
+          "optimizer": "rmsprop"
+        }
+      },
+      {
+        "trial": "2",
+        "val_accuracy": 0.7951200008392334,
+        "hyperparameters": {
+          "fine_tune_embeddings": false,
+          "d_model": 64,
+          "dropout": 0.2,
+          "num_blocks": 1,
+          "num_heads": 2,
+          "ff_dim": 128,
+          "dense_dropout": 0.2,
+          "learning_rate": 0.00012896725256243365,
+          "optimizer": "rmsprop"
+        }
+      }
+    ],
+    "train_subset_size": 10000,
+    "epochs_per_trial": 3,
+    "minutes": 22.3
+  },
+  "final_training": {
+    "epochs_run": 3,
+    "best_epoch": 1,
+    "max_epochs": 8,
+    "batch_size": 128,
+    "minutes": 8.2,
+    "history": {
+      "accuracy": [
+        0.8070650696754456,
+        0.9081426858901978,
+        0.9432951211929321
+      ],
+      "loss": [
+        0.40888622403144836,
+        0.23124083876609802,
+        0.15399208664894104
+      ],
+      "val_accuracy": [
+        0.8723533153533936,
+        0.8743698596954346,
+        0.8741681575775146
+      ],
+      "val_loss": [
+        0.3047337234020233,
+        0.31786686182022095,
+        0.36819398403167725
+      ],
+      "learning_rate": [
+        0.0005138775450177491,
+        0.0005138775450177491,
+        0.00025693877250887454
+      ]
+    }
+  },
+  "params": {
+    "total": 6203137,
+    "trainable": 6203137
+  }
+}

@@ -1,0 +1,8 @@
+# dataset (download from Kaggle, see README) and generated arrays
+data/*.csv
+data/processed/
+# hyperparameter-search scratch files
+**/tuner_logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
